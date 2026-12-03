@@ -8,9 +8,7 @@
     "build": "tsc && vp build",
     "preview": "vp preview"
   },
-  "dependencies": {
-    "drizzle-orm": "^0.45.4"
-  },
+  "dependencies": {},
   "devDependencies": {
     "typescript": "~7.0.2",
     "vite": "catalog:",
