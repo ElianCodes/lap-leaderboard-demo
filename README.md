@@ -17,11 +17,10 @@ vp install
 vpx void prepare
 ```
 
-Apply the existing migrations and populate the local database with demo data:
+Set up the local demo database using the TypeScript seed. This resets local data and reapplies the migrations, so only run it when you're happy to replace the local database:
 
 ```sh
-vpx void db migrate
-vpx void db execute --file db/seed.sql
+vpx void db seed
 ```
 
 Start the development server:
@@ -37,7 +36,7 @@ Open `http://localhost:5173` to see the leaderboard, or `/api/laps` to inspect t
 ```text
 db/
   schema.ts
-  seed.sql
+  seed.ts
   migrations/
 routes/
   api/
@@ -59,10 +58,10 @@ vp check
 vpx void deploy --platform cloudflare
 ```
 
-Local and deployed databases are separate. After verifying your deployment target, populate your own demo database:
+Local and deployed databases are separate. `void db seed` is local-only. After verifying your deployment target, populate your own demo database with the equivalent SQL:
 
 ```sh
-vpx void db execute --remote --file db/seed.sql
+vpx void db execute --remote "INSERT OR IGNORE INTO laps (id, driver, time_ms) VALUES (1, 'Alex', 92345), (2, 'Sam', 93120);"
 ```
 
 ## Learn more
