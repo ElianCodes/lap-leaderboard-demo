@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796294928700,
+      "tag": "20261203104848_exotic_paper_doll",
+      "breakpoints": true
+    }
+  ]
+}

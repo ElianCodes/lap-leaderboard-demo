@@ -1,0 +1,27 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Silverstone leaderboard</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body>
+    <main>
+      <h1>Silverstone leaderboard</h1>
+      <p>Formula 1 time trial · demo data</p>
+      <p id="status" role="status">Loading lap times…</p>
+      <table id="leaderboard" hidden>
+        <thead>
+          <tr>
+            <th scope="col">Position</th>
+            <th scope="col">Driver</th>
+            <th scope="col">Lap time</th>
+          </tr>
+        </thead>
+        <tbody id="laps"></tbody>
+      </table>
+    </main>
+    <script type="module" src="/src/laps.ts"></script>
+  </body>
+</html>

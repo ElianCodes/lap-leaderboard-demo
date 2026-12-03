@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "source": {},
+  "resolved": {
+    "account_id": "06cdee458565490e51fb913649735dc5",
+    "compatibility_date": "2026-02-24",
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "leaderboard-db",
+        "database_id": "59bf8b3b-7282-4cf3-b4cb-ed457fbb96b4",
+        "migrations_dir": "./db/migrations"
+      }
+    ],
+    "name": "leaderboard"
+  },
+  "text": "{\n  \"account_id\": \"06cdee458565490e51fb913649735dc5\",\n  \"compatibility_date\": \"2026-02-24\",\n  \"d1_databases\": [\n    {\n      \"binding\": \"DB\",\n      \"database_name\": \"leaderboard-db\",\n      \"database_id\": \"59bf8b3b-7282-4cf3-b4cb-ed457fbb96b4\",\n      \"migrations_dir\": \"./db/migrations\"\n    }\n  ],\n  \"name\": \"leaderboard\"\n}\n"
+}
